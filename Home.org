@@ -1,1 +1,3 @@
-VS Code Org Mode (~vscode-org-mode~) is an extension for Visual Studio Code that allows users to read and write ~.org~ files.
+VS Code Org Mode is an extension for Visual Studio Code inspired by the venerable [[http://orgmode.org/][Org mode for Emacs]]. Org lets you keep notes, maintain TODO lists, and author documents, all in plain text.
+
+This wiki is meant to document the functionality provided by the extension. It follows a similar structure to [[http://orgmode.org/manual/index.html][the Org Manual]].
