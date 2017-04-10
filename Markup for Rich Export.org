@@ -47,3 +47,21 @@ Format the current line as a literal (quotation).
 
 - Command: =org.literal=
 - Key: =ctrl+alt+o l=
+** Structural markup elements
+*** =Document title=
+Set a document's title with the line =#+TITLE: =
+
+: #+TITLE: Magna Carta
+
+Also available from the following snippet:
+- Prefix: =title=
+- Body: =#+TITLE: ${1:title text}=
+*** =Document options=
+- Prefix: =options=
+- Body: =#+OPTIONS: ${1:option text}=
+*** =Document table of contents=
+- Prefix: =toc=
+- Body: =#+TOC: ${1:toc text}=
+*** =Include file for export=
+- Prefix: =include=
+- Body: =#+INCLUDE: ${1:include file}=

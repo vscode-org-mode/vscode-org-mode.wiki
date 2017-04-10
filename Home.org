@@ -5,6 +5,8 @@ This wiki is meant to document the functionality provided by the extension. In d
 
 For each action in VS Code Org Mode, we provide the title, the command, and the key. The *title* is the human readable text used to access the action from the command palette. The *command* is the name of the TypeScript function used in defining custom keyboard shortcuts. The *key* is the default keybinding for invoking the action.
 
+For specifics, see the pages listed to the right (=-->=).
+
 The Extension is available on the [[https://marketplace.visualstudio.com/items?itemName=tootone.org-mode][VS Code Marketplace]].
 ** Installation
 Org Mode can be installed in a number of ways:
