@@ -6,11 +6,6 @@ With a description:
 Without a description
 : [[https://www.youtube.com/watch?v=dQw4w9WgXcQ]]
 
-    "link": {
-        "prefix": "link",
-        "body": "[[${1:link_path}]${2:[${3:Descriptor}]}]",
-        "description": "External link"
-
 Links can be inserted with the following snippet:
 *** =External link=
 - Prefix: =link=
