@@ -1,2 +1,33 @@
-* Emphasis and monospace
-* Literal examples
+** Emphasis and monospace
+*** =Org: Bold=
+- Command: =org.bold=
+- Key: =ctrl+alt+o b=
+*** =Org: Italic=
+- Command: =org.italic=
+- Key: =ctrl+alt+o i=
+*** =Org: Underline=
+- Command: =org.underline=
+- Key: =ctrl+alt+o u=
+*** =Org: Code=
+- Command: =org.code=
+- Key: =ctrl+alt+o c=
+*** =Org: Verbose=
+- Command: =org.verbose=
+- Key: =ctrl+alt+o v=
+*** =Org: Literal=
+- Command: =org.literal=
+- Key: =ctrl+alt+o l=
+** Literal examples
+** Snippets
+*** =Document title=
+- Body: =#+TITLE: ${1:title text}=
+- Prefix: =title=
+*** =Document options=
+- Body: =#+OPTIONS: ${1:option text}=
+- Prefix: =options=
+*** =Document table of contents=
+- Body: =#+TOC: ${1:toc text}=
+- Prefix: =toc=
+*** =Include file for export=
+- Body: =#+INCLUDE: ${1:include file}=
+- Prefix: =include=

@@ -1,3 +1,24 @@
-* Headlines
-* Structure editing
-* Plain lists
+** Headlines
+# Describe headline syntax
+** Structure editing
+*** =Org: Insert Heading Respect Content=
+Insert a new heading at the end of the current subtree. The new heading will match the same level as the previous header, or start as =h1= if there are no previous headers.
+
+- Command: =org.insertHeadingRespectContent=
+- Key: =ctrl+alt+o h=
+*** =Org: Insert Subheading=
+- Command: =org.insertSubheading=
+- Key: =ctrl+alt+o s=
+*** =Org: Do Demote=
+- Command: =org.doDemote=
+- Key: =ctrl+alt+o shift+d=
+*** =Org: Do Promote=
+- Command: =org.doPromote=
+- Key: =ctrl+alt+o shift+p=
+*** =Org: Promote Subtree=
+- Command: =org.promoteSubtree=
+- Key: =ctrl+alt+o p=
+*** =Org: Demote Subtree=
+- Command: =org.demoteSubtree=
+- Key: =ctrl+alt+o d=
+** Plain lists

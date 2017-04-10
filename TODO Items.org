@@ -1,1 +1,13 @@
-* Basic TODO functionality
+** Basic TODO functionality
+*** =Org: Increment Context=
+- Command: =org.incrementContext=
+- Key: =alt+right=
+*** =Org: Decrement Context=
+- Command: =org.decrementContext=
+- Key: =alt+left=
+** Customization
+"org.todoKeywords": {
+  "type": "array",
+  "default": ["TODO", "DONE"],
+  "description": "Specifies the types of TODO statuses available (for switching)."
+

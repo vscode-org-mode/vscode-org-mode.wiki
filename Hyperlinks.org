@@ -1,3 +1,8 @@
-* Link format
-* Interal links
-* External links
+** Link format
+    "link": {
+        "prefix": "link",
+        "body": "[[${1:link_path}]${2:[${3:Descriptor}]}]",
+        "description": "External link"
+
+** Interal links
+** External links

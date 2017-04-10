@@ -1,0 +1,10 @@
+** Creating timestamps
+*** =Org: Timestamp=
+- Command: =org.timestamp=
+- Key: =ctrl+alt+o t=
+*** =Org: Increment Context=
+- Command: =org.incrementContext=
+- Key: =alt+right=
+*** =Org: Decrement Context=
+- Command: =org.decrementContext=
+- Key: =alt+left=
