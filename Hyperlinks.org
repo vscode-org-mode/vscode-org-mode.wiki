@@ -1,8 +1,17 @@
 ** Link format
+Links can be given with or without a description.
+
+With a description:
+: [[https://en.wikipedia.org/wiki/Hero%2527s_journey][Hero's Journey]]
+Without a description
+: [[https://www.youtube.com/watch?v=dQw4w9WgXcQ]]
+
     "link": {
         "prefix": "link",
         "body": "[[${1:link_path}]${2:[${3:Descriptor}]}]",
         "description": "External link"
 
-** Interal links
-** External links
+Links can be inserted with the following snippet:
+*** =External link=
+- Prefix: =link=
+- Body: =[[${1:link_path}]${2:[${3:Descriptor}]}]=

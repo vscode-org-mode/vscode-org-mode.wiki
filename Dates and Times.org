@@ -1,10 +1,20 @@
+** Timestamps
+A timestamp is a specification of a date in a special format (=[1917-04-06 Fri]=, =[1941-12-08 Mon]=). Timestamps can appear anywhere in the headline or body of an Org tree entry.
+
+Users familiar with Emacs Org mode will note that the timestamps available in this extension are technically "inactive" timestamps. Since we have not implemented an agenda view, "active" timestamps would serve little purpose.
 ** Creating timestamps
 *** =Org: Timestamp=
+Insert today's date. This is one of the extension's most useful commands.
+
 - Command: =org.timestamp=
 - Key: =ctrl+alt+o t=
 *** =Org: Increment Context=
+Increment the date forwards by one day. Note that the cursor must be on a timestamp, otherwise this command will toggle TODO status.
+
 - Command: =org.incrementContext=
 - Key: =alt+right=
 *** =Org: Decrement Context=
+Increment the date backwards by one day. Note that the cursor must be on a timestamp, otherwise this command will toggle TODO status.
+
 - Command: =org.decrementContext=
 - Key: =alt+left=

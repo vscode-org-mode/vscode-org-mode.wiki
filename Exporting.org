@@ -1,1 +1,10 @@
 ** Comment lines
+Lines starting with =#= are treated as comments and are not exported.
+
+Likewise, regions surrounded by =#+BEGIN_COMMENT= ... =#+END_COMMENT= are not exported.
+
+The standard VS Code keybindings will toggle comment status:
+- Single line comments: =cmd+/= or =ctrl+/=
+- Block comments: =shift+opt+a=
+** Pandoc
+The extension does not provide an exporting interface, though documents created in it can be exported using external tools. We recommend [[http://pandoc.org/][Pandoc]].
