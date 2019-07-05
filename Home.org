@@ -7,7 +7,7 @@ For each action in VS Code Org Mode, we provide the title, the command, and the 
 
 For specifics, see the pages listed to the right (=-->=).
 
-The Extension is available on the [[https://marketplace.visualstudio.com/items?itemName=tootone.org-mode][VS Code Marketplace]].
+The Extension is available on the [[https://marketplace.visualstudio.com/items?itemName=vscode-org-mode.org-mode][VS Code Marketplace]].
 ** Installation
 Org Mode can be installed in a number of ways:
   - Launch VS Code Quick Open (=⌘+P= or =^+P=) and type ~ext install org-mode~.
