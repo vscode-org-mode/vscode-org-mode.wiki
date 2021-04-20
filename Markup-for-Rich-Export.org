@@ -6,7 +6,7 @@ You can make words *bold*, /italic/, _underlined_, =verbatim= and ~code~. Text i
 - verbatim: =
 - code: ~
 
-You can also mark lines as literals (quotations) by preceding them with =: =.
+You can also mark lines as literals (quotations) by preceding them with =:=.
 
 : 1. Refusal of the *Return*
 : 2. The Magic /Flight/
