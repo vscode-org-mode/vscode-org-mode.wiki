@@ -49,7 +49,7 @@ Format the current line as a literal (quotation).
 - Key: =ctrl+alt+o l=
 ** Structural markup elements
 *** =Document title=
-Set a document's title with the line =#+TITLE: =
+Set a document's title with the line =#+TITLE:=
 
 : #+TITLE: Magna Carta
 
